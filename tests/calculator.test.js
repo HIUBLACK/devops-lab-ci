@@ -1,5 +1,5 @@
 ﻿import { add, subtract, multiply, divide, modulo, power } from '../src/calculator.js';
-
+//
 describe('Calculator', () => {
   describe('add()', () => {
     test('Cong hai so duong', () => {
